@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>GitHub Profile Finder</h1>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <input type="text" id="username-input" placeholder="Enter GitHub username">
+      <button id="search-btn">Search</button>
+    </section>
+
+    <section id="profile-section" class="hidden">
+      <div class="profile-card">
+        <img id="avatar" src="" alt="Avatar">
+        <div class="profile-info">
+          <h2 id="name"></h2>
+          <p id="bio"></p>
+          <p id="location"></p>
+          <div class="stats">
+            <div><strong id="repos">0</strong> Repos</div>
+            <div><strong id="followers">0</strong> Followers</div>
+            <div><strong id="following">0</strong> Following</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="repo-section">
+        <h3>Repositories</h3>
+        <div class="repo-controls">
+          <label>Sort by:
+            <select id="sort-select">
+              <option value="stars">Stars</option>
+              <option value="forks">Forks</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+        <div id="repos-list"></div>
+      </div>
+    </section>
+
+    <p id="error-msg" class="error hidden">User not found. Try again!</p>
+  </main>
+
+  <footer>
+    <p>Built with ❤️ using GitHub API | Portfolio Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
